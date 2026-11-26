@@ -4,8 +4,10 @@ from datetime import date, timedelta
 from flask import Flask, render_template, request, redirect, session, url_for, flash, send_from_directory
 from werkzeug.security import generate_password_hash, check_password_hash
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 # Try loading .env if present
-env_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+env_file = os.path.join(BASE_DIR, ".env")
 if os.path.exists(env_file):
     with open(env_file, "r", encoding="utf-8") as f:
         for line in f:
@@ -14,7 +16,12 @@ if os.path.exists(env_file):
                 k, v = line.split("=", 1)
                 os.environ.setdefault(k.strip(), v.strip())
 
-app = Flask(__name__, static_folder="static", static_url_path="/static")
+app = Flask(
+    __name__,
+    template_folder=os.path.join(BASE_DIR, "templates"),
+    static_folder=os.path.join(BASE_DIR, "static"),
+    static_url_path="/static"
+)
 app.secret_key = os.environ.get("SECRET_KEY", "dev-only-change-this-key-scpt-2026")
 DATABASE_URL = os.environ.get("DATABASE_URL", "").strip()
 
@@ -587,9 +594,17 @@ _db_initialized = False
 @app.before_request
 def ensure_database():
     global _db_initialized
+    if request.path.startswith("/static") or request.path.startswith("/css"):
+        return
     if not _db_initialized:
-        init_db()
-        _db_initialized = True
+        try:
+            init_db()
+            _db_initialized = True
+        except Exception as e:
+            app.logger.warning(f"Database initialization deferred: {e}")
+            if request.path in ("/", "/favicon.ico"):
+                return
+            raise
 
 
 if __name__ == "__main__":
