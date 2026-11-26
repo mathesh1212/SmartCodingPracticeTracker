@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Coding Practice Tracker | Register</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/navbar.css">
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">
+            <span class="brand-logo">⌘</span>
+            <span class="brand-name">Smart Coding Practice Tracker</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/login">Login</a></li>
+            <li><a href="/register" class="active">Register</a></li>
+        </ul>
+    </nav>
+
+    <div class="login-page-wrap">
+        <div class="login-box">
+            <h1>Create Account</h1>
+            <p class="subtitle">Start tracking your coding journey today.</p>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% for category, message in messages %}
+                    <div class="flash-message flash-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endwith %}
+
+            <form class="auth-form" action="/register" method="POST">
+                <input type="text" name="fullname" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="text" name="username" placeholder="Username" required autocomplete="username">
+                <input type="password" name="password" placeholder="Password" required autocomplete="new-password">
+                <input type="password" name="confirm_password" placeholder="Confirm Password" required autocomplete="new-password">
+                <button type="submit">Register</button>
+            </form>
+
+            <div class="auth-links">
+                <p>Already have an account? <a href="/login">Login</a></p>
+                <p><a href="/admin/login">Administrator login</a></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

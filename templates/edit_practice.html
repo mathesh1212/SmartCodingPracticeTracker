@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Edit Practice</title>
+
+<link rel="stylesheet" href="{{ '/css/style.css' }}">
+<link rel="stylesheet" href="{{ '/css/navbar.css' }}">
+<link rel="stylesheet" href="{{ '/css/add_practice.css' }}">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="/dashboard" class="nav-brand">
+        <span class="brand-logo">⌘</span>
+        <span class="brand-name">Smart Coding Practice Tracker</span>
+    </a>
+    <ul class="nav-links">
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="practice-box">
+
+<h1>Edit Practice</h1>
+
+<form method="POST">
+
+<select name="language" required>
+
+<option value="HTML" {% if practice['language']=="HTML" %}selected{% endif %}>HTML</option>
+
+<option value="CSS" {% if practice['language']=="CSS" %}selected{% endif %}>CSS</option>
+
+<option value="JavaScript" {% if practice['language']=="JavaScript" %}selected{% endif %}>JavaScript</option>
+
+<option value="Python" {% if practice['language']=="Python" %}selected{% endif %}>Python</option>
+
+<option value="Flask" {% if practice['language']=="Flask" %}selected{% endif %}>Flask</option>
+
+<option value="MySQL" {% if practice['language']=="MySQL" %}selected{% endif %}>MySQL</option>
+
+<option value="MongoDB" {% if practice['language']=="MongoDB" %}selected{% endif %}>MongoDB</option>
+
+</select>
+
+<input
+type="text"
+name="topic"
+value="{{ practice['topic'] }}"
+required>
+
+<select name="difficulty" required>
+
+<option value="Easy"
+{% if practice['difficulty']=="Easy" %}selected{% endif %}>
+Easy
+</option>
+
+<option value="Medium"
+{% if practice['difficulty']=="Medium" %}selected{% endif %}>
+Medium
+</option>
+
+<option value="Hard"
+{% if practice['difficulty']=="Hard" %}selected{% endif %}>
+Hard
+</option>
+
+</select>
+
+<input
+type="number"
+name="duration"
+value="{{ practice['duration'] }}"
+required>
+
+<select name="status">
+
+<option value="Completed"
+{% if practice['status']=="Completed" %}selected{% endif %}>
+Completed
+</option>
+
+<option value="Pending"
+{% if practice['status']=="Pending" %}selected{% endif %}>
+Pending
+</option>
+
+</select>
+
+<textarea
+name="notes"
+rows="5">{{ practice['notes'] }}</textarea>
+
+<button type="submit">
+Update Practice
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

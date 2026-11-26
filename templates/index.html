@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Coding Practice Tracker</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/navbar.css">
+    <link rel="stylesheet" href="/css/home.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#home" class="nav-brand">
+            <span class="brand-logo">⌘</span>
+            <span class="brand-name">Smart Coding Practice Tracker</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#highlights">Statistics</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#activity">Activity</a></li>
+            <li><a href="#goals">Goals</a></li>
+            <li><a href="#stack">Tech Stack</a></li>
+            <li><a href="/login">Login</a></li>
+            <li><a href="/register" class="nav-btn-reg">Register</a></li>
+            <li><a href="/admin/login">Admin</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero-section" id="home">
+        <!-- Animated Background Canvas -->
+        <canvas id="hero-canvas" class="hero-canvas"></canvas>
+
+        <!-- Floating Ambient Code Snippets with Live Motion -->
+        <div class="code-bg snippet-1">const tracker = true;</div>
+        <div class="code-bg snippet-2">git commit -m 'update'</div>
+        <div class="code-bg snippet-3">print("Hello World")</div>
+        <div class="code-bg snippet-4">def learn_python(): return progress;</div>
+        <div class="code-bg snippet-5">console.log('Practice')</div>
+        <div class="code-bg snippet-6">import flask</div>
+        <div class="code-bg snippet-7">SELECT * FROM users;</div>
+        <div class="code-bg snippet-8">class Developer {}</div>
+        <div class="code-bg snippet-9">if (success) { learn(); }</div>
+        <div class="code-bg snippet-10">while(coding) { grow(); }</div>
+        <div class="code-bg snippet-11">for(let i=0; i&lt;10; i++)</div>
+        <div class="code-bg snippet-12">function code() {}</div>
+        <div class="code-bg snippet-13">HTML CSS JavaScript</div>
+        <div class="code-bg snippet-14">npm start</div>
+
+        <div class="hero-container">
+            <div class="badge-pill-hero">
+                <span class="badge-star">✦</span> YOUR DAILY CODING COMPANION <span class="badge-star">✦</span>
+            </div>
+
+            <h1 class="hero-title">
+                Build Your Coding Skills.<br>
+                <span class="gradient-text">One Day at a Time.</span>
+            </h1>
+
+            <p class="hero-description">
+                Track your daily coding practice, monitor your progress, improve your consistency and achieve your programming goals.
+            </p>
+
+            <div class="hero-actions">
+                <a href="/register" class="btn btn-primary">Get Started &rarr;</a>
+                <a href="/login" class="btn btn-secondary">Login</a>
+            </div>
+
+            <div class="hero-subtext">
+                <span class="cyan-star">✦</span> Practice consistently. Grow confidently.
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO 4-CARDS ROW -->
+    <section class="section-container highlights-section" id="highlights">
+        <div class="grid-4-row">
+            <div class="highlight-card">
+                <span class="card-num">01</span>
+                <div class="card-icon-box">💻</div>
+                <h3 class="card-title">Daily Practice</h3>
+                <p class="card-text">Record your coding activities every day.</p>
+            </div>
+            <div class="highlight-card">
+                <span class="card-num">02</span>
+                <div class="card-icon-box">📊</div>
+                <h3 class="card-title">Progress Tracking</h3>
+                <p class="card-text">Monitor your learning and coding progress.</p>
+            </div>
+            <div class="highlight-card">
+                <span class="card-num">03</span>
+                <div class="card-icon-box">🔥</div>
+                <h3 class="card-title">Practice Streak</h3>
+                <p class="card-text">Build consistency through regular practice.</p>
+            </div>
+            <div class="highlight-card">
+                <span class="card-num">04</span>
+                <div class="card-icon-box">🎯</div>
+                <h3 class="card-title">Learning Goals</h3>
+                <p class="card-text">Set targets and work towards achievements.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES 2X2 GRID SECTION -->
+    <section class="section-container features-section" id="features">
+        <div class="grid-2x2">
+            <div class="feature-card highlight-border">
+                <div class="feature-icon">💻</div>
+                <h3 class="feature-title">Daily Practice</h3>
+                <p class="feature-desc">Add your daily coding activities, programming language, topics and descriptions in one place.</p>
+                <span class="tag-badge">Practice Management</span>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3 class="feature-title">Progress Analytics</h3>
+                <p class="feature-desc">View your coding history, monitor completed tasks and understand your learning progress.</p>
+                <span class="tag-badge">Smart Analytics</span>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔥</div>
+                <h3 class="feature-title">Coding Streak</h3>
+                <p class="feature-desc">Stay motivated by practising regularly and building a consistent coding routine.</p>
+                <span class="tag-badge">Daily Consistency</span>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3 class="feature-title">Learning Goals</h3>
+                <p class="feature-desc">Set your weekly coding targets, measure your achievements and stay focused.</p>
+                <span class="tag-badge">Goal Tracking</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="section-container how-it-works-section" id="how-it-works">
+        <div class="section-badge-small">SIMPLE WORKFLOW</div>
+        <h2 class="section-heading">How It Works</h2>
+        <p class="section-subheading">Start your coding journey in four simple steps.</p>
+
+        <div class="grid-4-row">
+            <div class="step-card">
+                <span class="step-num purple-num">01</span>
+                <div class="step-icon-box purple-bg">👤</div>
+                <h3 class="step-title">Create Account</h3>
+                <p class="step-desc">Register and create your personal coding account.</p>
+            </div>
+            <div class="step-card">
+                <span class="step-num blue-num">02</span>
+                <div class="step-icon-box blue-bg">💻</div>
+                <h3 class="step-title">Add Practice</h3>
+                <p class="step-desc">Record your daily coding activities and topics.</p>
+            </div>
+            <div class="step-card">
+                <span class="step-num blue-num">03</span>
+                <div class="step-icon-box rainbow-bg">📊</div>
+                <h3 class="step-title">Track Progress</h3>
+                <p class="step-desc">Monitor your coding history and learning progress.</p>
+            </div>
+            <div class="step-card">
+                <span class="step-num blue-num">04</span>
+                <div class="step-icon-box gold-bg">🏆</div>
+                <h3 class="step-title">Achieve Goals</h3>
+                <p class="step-desc">Build consistency and achieve your coding goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- YOUR CODING ACTIVITY SECTION -->
+    <section class="section-container activity-section" id="activity">
+        <div class="section-badge-small">YOUR CONSISTENCY</div>
+        <h2 class="section-heading">Your Coding Activity</h2>
+        <p class="section-subheading">Every day is a new opportunity to improve your coding skills.</p>
+
+        <div class="activity-card">
+            <div class="activity-header">
+                <div>
+                    <h3 class="activity-title">Practice Contributions</h3>
+                    <p class="activity-subtitle">Your coding journey at a glance</p>
+                </div>
+                <button class="pill-btn-outline" type="button">Last 12 Weeks</button>
+            </div>
+
+            <!-- Heatmap Grid -->
+            <div class="heatmap-wrapper">
+                <div class="heatmap-days">
+                    <span>Mon</span>
+                    <span>Tue</span>
+                    <span>Wed</span>
+                    <span>Thu</span>
+                    <span>Fri</span>
+                    <span>Sat</span>
+                    <span>Sun</span>
+                </div>
+                <div class="heatmap-grid">
+                    <!-- Column 1 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-3" title="Mon: Active"></div>
+                        <div class="cell lvl-3" title="Tue: Active"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                    </div>
+                    <!-- Column 2 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-3"></div>
+                    </div>
+                    <!-- Column 3 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                    </div>
+                    <!-- Column 4 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                    </div>
+                    <!-- Column 5 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                    </div>
+                    <!-- Column 6 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-1"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                    </div>
+                    <!-- Column 7 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-0"></div>
+                    </div>
+                    <!-- Column 8 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-0"></div>
+                    </div>
+                    <!-- Column 9 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                    </div>
+                    <!-- Column 10 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-3"></div>
+                    </div>
+                    <!-- Column 11 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-0"></div>
+                    </div>
+                    <!-- Column 12 -->
+                    <div class="heatmap-col">
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-2"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-3"></div>
+                        <div class="cell lvl-0"></div>
+                        <div class="cell lvl-0"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legend -->
+            <div class="heatmap-legend">
+                <span>Less</span>
+                <span class="leg-cell lvl-0"></span>
+                <span class="leg-cell lvl-1"></span>
+                <span class="leg-cell lvl-2"></span>
+                <span class="leg-cell lvl-3"></span>
+                <span>More</span>
+            </div>
+
+            <p class="preview-note">* Preview activity pattern – actual practice data will be connected later.</p>
+        </div>
+    </section>
+
+    <!-- GOALS & ACHIEVEMENTS SECTION -->
+    <section class="section-container goals-section" id="goals">
+        <h2 class="section-heading">Goals & Achievements</h2>
+        <p class="section-subheading">Set your targets, track your progress and celebrate every milestone.</p>
+
+        <!-- 2 Progress Targets Row -->
+        <div class="grid-2-col">
+            <div class="goal-card">
+                <div class="goal-header">
+                    <div class="goal-icon-box purple-bg">🎯</div>
+                    <span class="pill-badge-outline">Weekly Target</span>
+                </div>
+                <h3 class="goal-title">Weekly Coding Goal</h3>
+                <p class="goal-desc">Stay consistent and complete your weekly coding target.</p>
+                <div class="goal-stat-row">
+                    <span>Weekly Progress</span>
+                    <strong class="stat-num">5 / 7 Days</strong>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill cyan-fill" style="width: 71%;"></div>
+                </div>
+                <p class="goal-footer-text">Keep going! You're making progress.</p>
+            </div>
+
+            <div class="goal-card">
+                <div class="goal-header">
+                    <div class="goal-icon-box blue-bg">💻</div>
+                    <span class="pill-badge-outline">Practice Target</span>
+                </div>
+                <h3 class="goal-title">Practice Sessions</h3>
+                <p class="goal-desc">Complete coding sessions and improve your programming skills.</p>
+                <div class="goal-stat-row">
+                    <span>Monthly Target</span>
+                    <strong class="stat-num">12 / 20 Sessions</strong>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill green-fill" style="width: 60%;"></div>
+                </div>
+                <p class="goal-footer-text">8 more sessions to reach your target.</p>
+            </div>
+        </div>
+
+        <!-- Achievements Subsection -->
+        <div class="achievements-subsection">
+            <h3 class="achievements-heading">🏆 Your Achievements</h3>
+            <p class="achievements-subheading">Every small step takes you closer to success.</p>
+
+            <div class="grid-4-row">
+                <div class="achievement-card">
+                    <div class="achieve-icon-circle purple-circle">🌱</div>
+                    <h4 class="achieve-title">First Step</h4>
+                    <p class="achieve-desc">Started your coding journey.</p>
+                    <span class="achieve-badge">Getting Started</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achieve-icon-circle purple-circle">🔥</div>
+                    <h4 class="achieve-title">Consistency</h4>
+                    <p class="achieve-desc">Practised coding regularly.</p>
+                    <span class="achieve-badge">Keep Going</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achieve-icon-circle purple-circle">⚡</div>
+                    <h4 class="achieve-title">Goal Setter</h4>
+                    <p class="achieve-desc">Created your learning goals.</p>
+                    <span class="achieve-badge">Goal Focused</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achieve-icon-circle purple-circle">🚀</div>
+                    <h4 class="achieve-title">Rising Developer</h4>
+                    <p class="achieve-desc">Made progress in your coding journey.</p>
+                    <span class="achieve-badge">Level Up</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECHNOLOGY STACK SECTION -->
+    <section class="section-container stack-section" id="stack">
+        <h2 class="section-heading">Our Technology Stack</h2>
+        <p class="section-subheading">Powerful technologies working together to deliver a smooth coding practice experience.</p>
+
+        <!-- Frontend Technologies -->
+        <div class="stack-group">
+            <h3 class="stack-group-title">🎨 Frontend Technologies</h3>
+            <div class="grid-3-col">
+                <div class="stack-card">
+                    <div class="stack-icon-box purple-bg">🌐</div>
+                    <h4 class="stack-name">HTML5</h4>
+                    <p class="stack-desc">Structure of the web application.</p>
+                    <span class="stack-badge">Frontend</span>
+                </div>
+                <div class="stack-card">
+                    <div class="stack-icon-box purple-bg">🎨</div>
+                    <h4 class="stack-name">CSS3</h4>
+                    <p class="stack-desc">Styling and responsive user interface.</p>
+                    <span class="stack-badge">Frontend</span>
+                </div>
+                <div class="stack-card">
+                    <div class="stack-icon-box purple-bg">⚡</div>
+                    <h4 class="stack-name">JavaScript</h4>
+                    <p class="stack-desc">Interactive elements and animations.</p>
+                    <span class="stack-badge">Frontend</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Backend Technology -->
+        <div class="stack-group">
+            <h3 class="stack-group-title">⚙️ Backend Technology</h3>
+            <div class="grid-2-col">
+                <div class="stack-card">
+                    <div class="stack-icon-box purple-bg">🐍</div>
+                    <h4 class="stack-name">Python</h4>
+                    <p class="stack-desc">Backend programming and application logic.</p>
+                    <span class="stack-badge">Programming</span>
+                </div>
+                <div class="stack-card">
+                    <div class="stack-icon-box purple-bg">🔧</div>
+                    <h4 class="stack-name">Flask</h4>
+                    <p class="stack-desc">Web framework for application development.</p>
+                    <span class="stack-badge">Backend</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Database Technology -->
+        <div class="stack-group">
+            <h3 class="stack-group-title">🗄️ Database Technology</h3>
+            <div class="grid-1-col-inline">
+                <div class="stack-card">
+                    <div class="stack-icon-box purple-bg">🐘</div>
+                    <h4 class="stack-name">PostgreSQL</h4>
+                    <p class="stack-desc">Stores user accounts and coding practice records.</p>
+                    <span class="stack-badge">Database</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Development Tools -->
+        <div class="stack-group">
+            <h3 class="stack-group-title">🛠️ Development Tools</h3>
+            <div class="grid-2-col">
+                <div class="stack-card">
+                    <div class="stack-icon-box purple-bg">💻</div>
+                    <h4 class="stack-name">VS Code</h4>
+                    <p class="stack-desc">Code editing and project development.</p>
+                    <span class="stack-badge">IDE</span>
+                </div>
+                <div class="stack-card">
+                    <div class="stack-icon-box purple-bg">🔀</div>
+                    <h4 class="stack-name">Git</h4>
+                    <p class="stack-desc">Version control and source code management.</p>
+                    <span class="stack-badge">Version Control</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section" id="footer">
+        <div class="footer-container">
+            <div class="footer-col footer-brand">
+                <div class="footer-logo">
+                    <span class="brand-logo">⌘</span>
+                    <span class="brand-title">Smart Coding Practice Tracker</span>
+                </div>
+                <p class="footer-text">
+                    Build your coding skills one day at a time. Track your daily practice, monitor your progress and achieve your programming goals.
+                </p>
+                <div class="footer-tagline">
+                    <span class="cyan-star">✦</span> Practice Consistently. Grow Confidently.
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-nav">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#highlights">Statistics</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Explore</h4>
+                <ul class="footer-nav">
+                    <li><a href="#activity">Coding Activity</a></li>
+                    <li><a href="#goals">Goals & Achievements</a></li>
+                    <li><a href="#stack">Technology Stack</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Account</h4>
+                <ul class="footer-nav">
+                    <li><a href="/login">Login</a></li>
+                    <li><a href="/register">Register</a></li>
+                    <li><a href="/admin/login">Admin Login</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Smart Coding Practice Tracker. All Rights Reserved.</span>
+            <span>Designed with ❤️ for Developers.</span>
+        </div>
+    </footer>
+
+    <script>
+        // --- INTERACTIVE HERO BACKGROUND ANIMATION (VIDEO / MOTION GRAPHICS) ---
+        (function() {
+            const canvas = document.getElementById('hero-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            const hero = document.getElementById('home');
+            let width, height;
+            let animationFrameId;
+            let isVisible = true;
+
+            const codeTokens = ['{', '}', '<', '>', '/', ';', 'const', 'def', '=>', '0', '1', '++', '[]', '()', 'import', 'print', 'return', 'class', 'log', 'null'];
+            const colors = ['rgba(56, 189, 248, ', 'rgba(168, 85, 247, ', 'rgba(34, 197, 94, '];
+
+            function resize() {
+                if (!hero) return;
+                width = canvas.width = hero.offsetWidth;
+                height = canvas.height = hero.offsetHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+
+            // Particles Array
+            const particleCount = 45;
+            const particles = [];
+
+            for (let i = 0; i < particleCount; i++) {
+                particles.push({
+                    x: Math.random() * (width || window.innerWidth),
+                    y: Math.random() * (height || window.innerHeight),
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: -0.3 - Math.random() * 0.5, // gentle upward drift
+                    size: 10 + Math.random() * 5,
+                    char: codeTokens[Math.floor(Math.random() * codeTokens.length)],
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    alpha: 0.12 + Math.random() * 0.22,
+                    isText: Math.random() > 0.4,
+                    pulse: Math.random() * Math.PI,
+                    pulseSpeed: 0.02 + Math.random() * 0.03
+                });
+            }
+
+            // Mouse parallax for 3D video effect
+            let mouseX = 0, mouseY = 0, targetX = 0, targetY = 0;
+            if (hero) {
+                hero.addEventListener('mousemove', function(e) {
+                    const rect = hero.getBoundingClientRect();
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    targetX = (e.clientX - rect.left - centerX) / centerX;
+                    targetY = (e.clientY - rect.top - centerY) / centerY;
+                });
+                hero.addEventListener('mouseleave', function() {
+                    targetX = 0;
+                    targetY = 0;
+                });
+            }
+
+            // Code snippet DOM elements parallax tilt
+            const snippets = document.querySelectorAll('.code-bg');
+            const snippetFactors = Array.from(snippets).map(() => 8 + Math.random() * 14);
+
+            function animate() {
+                if (!isVisible) return;
+
+                // Smooth mouse interpolation
+                mouseX += (targetX - mouseX) * 0.05;
+                mouseY += (targetY - mouseY) * 0.05;
+
+                // Shift snippets slightly with mouse
+                snippets.forEach((el, idx) => {
+                    const factor = snippetFactors[idx];
+                    el.style.transform = `translate3d(${mouseX * factor}px, ${mouseY * factor}px, 0)`;
+                });
+
+                ctx.clearRect(0, 0, width, height);
+
+                // Draw connecting cyber lines between close particles
+                for (let i = 0; i < particles.length; i++) {
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 110) {
+                            ctx.beginPath();
+                            ctx.strokeStyle = `rgba(56, 189, 248, ${0.05 * (1 - dist / 110)})`;
+                            ctx.lineWidth = 0.8;
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.stroke();
+                        }
+                    }
+                }
+
+                // Render particles
+                for (let i = 0; i < particles.length; i++) {
+                    const p = particles[i];
+                    p.x += p.vx + mouseX * 0.2;
+                    p.y += p.vy;
+                    p.pulse += p.pulseSpeed;
+
+                    const currentAlpha = p.alpha + Math.sin(p.pulse) * 0.08;
+
+                    if (p.isText) {
+                        ctx.font = `${p.size}px Consolas, monospace`;
+                        ctx.fillStyle = p.color + Math.max(0.05, currentAlpha) + ')';
+                        ctx.fillText(p.char, p.x, p.y);
+                    } else {
+                        // Glowing star dot
+                        ctx.beginPath();
+                        ctx.arc(p.x, p.y, p.size / 6, 0, Math.PI * 2);
+                        ctx.fillStyle = p.color + Math.max(0.08, currentAlpha * 1.5) + ')';
+                        ctx.shadowColor = p.color + '0.6)';
+                        ctx.shadowBlur = 8;
+                        ctx.fill();
+                        ctx.shadowBlur = 0;
+                    }
+
+                    // Wrap edges
+                    if (p.y < -20) { p.y = height + 20; p.x = Math.random() * width; }
+                    if (p.x < -20) p.x = width + 20;
+                    if (p.x > width + 20) p.x = -20;
+                }
+
+                animationFrameId = requestAnimationFrame(animate);
+            }
+
+            // Pause when scrolled out of view to save CPU/battery
+            if ('IntersectionObserver' in window && hero) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        isVisible = entry.isIntersecting;
+                        if (isVisible) {
+                            cancelAnimationFrame(animationFrameId);
+                            animationFrameId = requestAnimationFrame(animate);
+                        }
+                    });
+                }, { threshold: 0.1 });
+                observer.observe(hero);
+            } else {
+                animationFrameId = requestAnimationFrame(animate);
+            }
+        })();
+
+        // --- MOBILE NAV TOGGLE & PRECISE ONE-PAGE SECTION SCROLLING ---
+        (function() {
+            const navToggle = document.getElementById('navToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            if (navToggle && navLinks) {
+                navToggle.addEventListener('click', function() {
+                    navToggle.classList.toggle('open');
+                    navLinks.classList.toggle('open');
+                });
+            }
+
+            // Smooth scroll to sections with exact navbar offset for 100% full-screen fit
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (!targetId || targetId === '#') return;
+                    const targetEl = document.querySelector(targetId);
+                    if (targetEl) {
+                        e.preventDefault();
+                        const navHeight = 72;
+                        const elementTop = targetEl.getBoundingClientRect().top + window.pageYOffset;
+                        const targetOffset = targetId === '#home' ? 0 : elementTop - navHeight;
+
+                        window.scrollTo({
+                            top: targetOffset,
+                            behavior: 'smooth'
+                        });
+
+                        // Update active state in navbar
+                        document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+                        const matchingNavLink = document.querySelector(`.nav-links a[href="${targetId}"]`);
+                        if (matchingNavLink) matchingNavLink.classList.add('active');
+
+                        // Close mobile menu if open
+                        if (navLinks && navLinks.classList.contains('open')) {
+                            navLinks.classList.remove('open');
+                            navToggle.classList.remove('open');
+                        }
+                    }
+                });
+            });
+
+            // Update active navbar item on scroll
+            const sections = document.querySelectorAll('header[id], section[id], footer[id]');
+            window.addEventListener('scroll', function() {
+                const scrollPos = window.pageYOffset + 120;
+                sections.forEach(sec => {
+                    const top = sec.offsetTop;
+                    const height = sec.offsetHeight;
+                    const id = sec.getAttribute('id');
+                    if (scrollPos >= top && scrollPos < top + height) {
+                        document.querySelectorAll('.nav-links a').forEach(a => {
+                            if (a.getAttribute('href') === '#' + id) {
+                                a.classList.add('active');
+                            } else if (a.getAttribute('href')?.startsWith('#')) {
+                                a.classList.remove('active');
+                            }
+                        });
+                    }
+                });
+            }, { passive: true });
+        })();
+    </script>
+</body>
+</html>
